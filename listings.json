@@ -1,7 +1,7 @@
 {
 "schema": 1,
-"checked": "2026-12-08",
-"built": "2026-12-08T09:22:35-05:00",
+"checked": "2026-12-09",
+"built": "2026-12-09T09:14:22-05:00",
 "listings": [
 {
 "id": "ab-1638813467534545758",
@@ -32,7 +32,7 @@
 ],
 "url": "https://www.airbnb.com/rooms/1638813467534545758",
 "airbnb": true,
-"checked": "2026-12-02",
+"checked": "2026-12-09",
 "photos": [
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1638813467534545758/original/dce56588-a5bd-48ae-9df4-6d371c3efda9.png?im_w=720",
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1638813467534545758/original/cd2989ef-571c-4765-b76a-070dc4fc447a.jpeg?im_w=720",
@@ -299,7 +299,7 @@
 "rating": 4.5,
 "reviews": 4,
 "badge": "LUXE",
-"fri": 3159,
+"fri": 3163,
 "thu": null,
 "price_basis": "Airbnb total incl. fees, excl. taxes · rechecked Oct 12, same total for 10–11 guests",
 "lat": 40.6464,
@@ -312,7 +312,7 @@
 "url": "https://www.airbnb.com/rooms/1711002432388243348",
 "airbnb": true,
 "thu_status": "Unavailable",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "photos": [
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1711002432388243348/original/691f99ab-cf38-4bc7-9eb8-376070d86e20.png?im_w=720",
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1711002432388243348/original/907e28b5-5f11-436b-892f-259e994fa216.png?im_w=720",
@@ -453,7 +453,7 @@
 ],
 "url": "https://www.airbnb.com/rooms/1100115580005914717",
 "airbnb": true,
-"checked": "2026-12-02",
+"checked": "2026-12-09",
 "photos": [
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1100115580005914717/original/a2c617a9-04d6-4288-b564-f1f9929c7fb1.jpeg?im_w=720",
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1100115580005914717/original/448d057e-4b6c-4e37-a5d3-93c17d949f55.jpeg?im_w=720",
@@ -941,7 +941,7 @@
 ],
 "url": "https://www.airbnb.com/rooms/52988729",
 "airbnb": true,
-"checked": "2026-12-02",
+"checked": "2026-12-09",
 "photos": [
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-52988729/original/0c5f805d-0f5a-4cc6-9cc2-f98777e5126e.jpeg?im_w=720",
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-52988729/original/8c988b51-d87b-41a2-aa65-80cbd03ecee5.jpeg?im_w=720",
@@ -1155,7 +1155,7 @@
 ],
 "url": "https://www.airbnb.com/rooms/911054031767363508",
 "airbnb": true,
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "photos": [
 "https://a0.muscache.com/im/pictures/hosting/Hosting-911054031767363508/original/86a7cc92-a4d1-407f-b40a-55dd119a468a.png?im_w=720",
 "https://a0.muscache.com/im/pictures/hosting/Hosting-911054031767363508/original/02b48ab4-921d-4692-8034-01fca280e4a4.png?im_w=720",
@@ -1287,8 +1287,8 @@
 "rating": 5.0,
 "reviews": 2,
 "badge": "SUPERHOST",
-"fri": 1700,
-"thu": 2157,
+"fri": 1689,
+"thu": 2141,
 "price_basis": "Airbnb total incl. fees, excl. taxes",
 "lat": 40.67295,
 "lng": -111.43304,
@@ -1303,7 +1303,7 @@
 ],
 "url": "https://www.airbnb.com/rooms/1690011273056812203",
 "airbnb": true,
-"checked": "2026-12-02",
+"checked": "2026-12-09",
 "photos": [
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1690011273056812203/original/a85d55b3-ae71-4112-8dc5-b5a668d38387.jpeg?im_w=720",
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1690011273056812203/original/127d3873-387c-42f7-bad1-031d820a1477.jpeg?im_w=720",
@@ -1588,7 +1588,7 @@
 ],
 "url": "https://www.airbnb.com/rooms/1496551790362232164",
 "airbnb": true,
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "photos": [
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1496551790362232164/original/6baf62a7-c38b-4d4c-b677-b8eaec50b9b0.jpeg?im_w=720",
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1496551790362232164/original/1ff8c87d-4578-4691-bb98-323f409456a3.jpeg?im_w=720",
@@ -1791,8 +1791,8 @@
 "rating": 4.67,
 "reviews": 6,
 "badge": "SUPERHOST",
-"fri": 1279,
-"thu": 1545,
+"fri": 1272,
+"thu": 1534,
 "price_basis": "Airbnb total incl. fees, excl. taxes",
 "lat": 40.6279,
 "lng": -111.4357,
@@ -1804,7 +1804,7 @@
 ],
 "url": "https://www.airbnb.com/rooms/1201439119499774710",
 "airbnb": true,
-"checked": "2026-12-02",
+"checked": "2026-12-09",
 "photos": [
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1201439119499774710/original/0560ce05-46da-427b-b2e0-83cfe79f1b3a.jpeg?im_w=720",
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1201439119499774710/original/a0b8797d-2003-4f13-aa9d-b74328402436.jpeg?im_w=720",
@@ -1935,7 +1935,7 @@
 "reviews": 6,
 "badge": "SUPERHOST",
 "fri": null,
-"thu": 2351,
+"thu": 2352,
 "price_basis": "Airbnb total incl. fees, excl. taxes",
 "lat": 40.62919,
 "lng": -111.43079,
@@ -1949,7 +1949,7 @@
 "url": "https://www.airbnb.com/rooms/1695884741265796434",
 "airbnb": true,
 "fri_status": "Min stay 3 nights",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "photos": [
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1695884741265796434/original/82f51794-284d-41c0-b950-128b51878e7f.jpeg?im_w=720",
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1695884741265796434/original/4fe20392-da4e-458c-8ae9-280aad7fe585.jpeg?im_w=720",
@@ -2225,7 +2225,7 @@
 ],
 "url": "https://www.airbnb.com/rooms/1792096852836576896",
 "airbnb": true,
-"checked": "2026-12-02",
+"checked": "2026-12-09",
 "photos": [
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1792096852836576896/original/9d6a7ce1-82e2-4a6c-b510-76b242be3d63.jpeg?im_w=720",
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1792096852836576896/original/ab903790-8fae-48b4-9326-633b7de48aa2.jpeg?im_w=720",
@@ -4608,8 +4608,8 @@
 "sleeps": 16,
 "rating": 5.0,
 "reviews": 3,
-"fri": 4193,
-"thu": 5858,
+"fri": 4215,
+"thu": 5869,
 "price_basis": "Vrbo total for 11 guests, all fees included · free cancellation until ~Apr 18–19, 2027, partial refund until ~May 18 · Airbnb alt link: not rechecked Dec 6",
 "lat": 40.6478,
 "lng": -111.5012,
@@ -4622,7 +4622,7 @@
 "airbnb": true,
 "srcfile": "ext2/norfolk21.html",
 "srctype": "Airbnb",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "alt_url": "https://www.airbnb.com/rooms/1689969478201906646",
 "max_guests": 18,
 "photos": [
@@ -5172,7 +5172,7 @@
 "https://a0.muscache.com/im/pictures/hosting/Hosting-849218033447943012/original/149f8f9c-0719-4788-a58d-124072f36e83.jpeg?im_w=720",
 "https://a0.muscache.com/im/pictures/hosting/Hosting-849218033447943012/original/12d0635b-b60f-4fb1-a47c-f1c3d175e279.jpeg?im_w=720"
 ],
-"checked": "2026-12-02",
+"checked": "2026-12-09",
 "pl": [
 "Exterior",
 "Kitchen",
@@ -5455,7 +5455,7 @@
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1738589890720018710/original/aecb3b25-ab9c-45f1-a355-fe98c3209fef.jpeg?im_w=720"
 ],
 "fri_status": "Min stay 3 nights",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "max_guests": 11,
 "pl": [
 "Exterior",
@@ -5526,7 +5526,7 @@
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1497327845221076010/original/414dc89f-abc9-431b-88be-765792ff5f38.jpeg?im_w=720"
 ],
 "fri_status": "Min stay 3 nights",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "max_guests": 9,
 "pl": [
 "Exterior",
@@ -5599,7 +5599,7 @@
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-624801791511932117/original/530d82df-ebd2-45c9-bb80-574e283c4006.jpeg?im_w=720"
 ],
 "fri_status": "Min stay 3 nights",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "max_guests": 10,
 "pl": [
 "Exterior",
@@ -5660,7 +5660,7 @@
 "https://a0.muscache.com/im/pictures/e260f044-95a7-45b3-ac64-4e87697f88b5.jpg?im_w=720"
 ],
 "fri_status": "Min stay 3 nights",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "max_guests": 10,
 "pl": [
 "Exterior",
@@ -5722,7 +5722,7 @@
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1237179506069103065/original/85b0e720-d0b1-4f88-9aaf-a4ed119a83f6.jpeg?im_w=720"
 ],
 "fri_status": "Min stay 3 nights",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "pl": [
 "Exterior",
 "Kitchen",
@@ -5794,7 +5794,7 @@
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-47054326/original/a6cd5931-1211-4570-b4ab-0132e9eb0d91.jpeg?im_w=720"
 ],
 "fri_status": "Min stay 3 nights",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "max_guests": 10,
 "pl": [
 "Exterior",
@@ -5933,7 +5933,7 @@
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1592232501589945132/original/3c6d2ffe-64d9-41d5-a4af-4943350284c8.jpeg?im_w=720",
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1592232501589945132/original/00ee6044-94ae-4c2a-920e-e8c747f6334b.jpeg?im_w=720"
 ],
-"checked": "2026-12-02",
+"checked": "2026-12-09",
 "pl": [
 "Exterior",
 "Kitchen",
@@ -6063,7 +6063,7 @@
 "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTM4NTU1MjUxMjgxMTk0NjA0OA==/original/33c52f70-31d4-44a0-be12-946907cb6eee.jpeg?im_w=720"
 ],
 "fri_status": "Min stay 3 nights",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "max_guests": 10,
 "pl": [
 "Outdoor",
@@ -6397,7 +6397,7 @@
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1368973511689356769/original/990075e6-646a-4e11-96e6-45a9b62d9dd9.png?im_w=720"
 ],
 "fri_status": "Min stay 3 nights",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "pl": [
 "Exterior",
 "Kitchen",
@@ -6470,7 +6470,7 @@
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-915351556084533120/original/6fd9d527-e642-4ee0-bdb7-e0e0153e0780.jpeg?im_w=720"
 ],
 "fri_status": "Min stay 3 nights",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "pl": [
 "Kitchen",
 "Living",
@@ -6542,7 +6542,7 @@
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1147876303088783710/original/0aac2f87-0478-4a17-a724-803f4cc967c2.jpeg?im_w=720",
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1147876303088783710/original/d8f8fca7-c3e1-426e-97af-a8d903d7ef9d.jpeg?im_w=720"
 ],
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "pl": [
 "Kitchen",
 "Living",
@@ -6965,7 +6965,7 @@
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-43278250/original/52b6e5a9-ae12-4bfb-ae98-90ac1759c44e.jpeg?im_w=720",
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-43278250/original/f7f13076-92a4-4cd6-8997-1585e00b11e0.jpeg?im_w=720"
 ],
-"checked": "2026-12-02",
+"checked": "2026-12-09",
 "pl": [
 "Kitchen",
 "Living",
@@ -7145,8 +7145,8 @@
 "sleeps": 12,
 "rating": 5.0,
 "reviews": 1,
-"fri": 2186,
-"thu": 3081,
+"fri": 2170,
+"thu": 3050,
 "thu_note": null,
 "price_basis": "incl. fees, excl. taxes (Old Town search) · rechecked Oct 12, same total for 10–11 guests",
 "lat": 40.6408,
@@ -7177,7 +7177,7 @@
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1601836558116797519/original/be8bf95a-2cec-4d92-b9ec-a40b5f6ef559.jpeg?im_w=720"
 ],
 "alt_url": "https://www.vrbo.com/5053236",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "pl": [
 "Exterior",
 "Kitchen",
@@ -7431,8 +7431,8 @@
 "sleeps": 12,
 "rating": null,
 "reviews": 0,
-"fri": 2146,
-"thu": 2875,
+"fri": 2121,
+"thu": 2841,
 "thu_note": null,
 "price_basis": "incl. fees, excl. taxes (Old Town search)",
 "lat": 40.6502,
@@ -7461,7 +7461,7 @@
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1016624666210412396/original/37f226c1-f447-431e-b8ae-51f47dccfbf8.jpeg?im_w=720",
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1016624666210412396/original/dbb0e606-b57b-48de-b907-319c797756cd.jpeg?im_w=720"
 ],
-"checked": "2026-12-02",
+"checked": "2026-12-09",
 "pl": [
 "Kitchen",
 "Living",
@@ -7606,7 +7606,7 @@
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1785817219099432159/original/dad029bd-6d85-41c8-a4ae-904c5551906f.jpeg?im_w=720"
 ],
 "fri_status": "Min stay 3 nights",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "pl": [
 "Kitchen",
 "Living",
@@ -7679,7 +7679,7 @@
 "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1423232157001252818/original/784f6d77-ece9-4eb2-a4a1-4b91c45da04a.jpeg?im_w=720"
 ],
 "fri_status": "Min stay 3 nights",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "max_guests": 11,
 "pl": [
 "Exterior",
@@ -7750,7 +7750,7 @@
 "https://a0.muscache.com/im/pictures/hosting/Hosting-1268276870825300371/original/d77cf236-6289-4f74-9840-da3199d861e5.jpeg?im_w=720"
 ],
 "fri_status": "Min stay 3 nights",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "pl": [
 "Exterior",
 "Kitchen",
@@ -8446,7 +8446,7 @@
 "rating_raw": "9.8/10",
 "reviews": 38,
 "fri": 3698,
-"thu": 4544,
+"thu": 4551,
 "price_basis": "Vrbo total, all fees included",
 "lat": 40.6493,
 "lng": -111.502976,
@@ -8464,7 +8464,7 @@
 "https://media.vrbo.com/lodging/24000000/23360000/23359500/23359403/0339d19a.jpg?impolicy=resizecrop&rw=600&ra=fit",
 "https://media.vrbo.com/lodging/24000000/23360000/23359500/23359403/3ef7b8d0.jpg?impolicy=resizecrop&rw=600&ra=fit"
 ],
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "max_guests": 20,
 "pl": [
 "Exterior",
